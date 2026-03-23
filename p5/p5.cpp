@@ -20,38 +20,28 @@ int main()
 
     for (int i = 0; i < k; i++) {
         S[i] = i + 1;
-    }
-
-    for (int i = 0; i < k; i++) {
         int j = rand() % k;
         swap(S[i], S[j]);
-    }
-
-    for (int i = 0; i < k; i++) {
         cout << S[i] << " ";
     }
+
     cout << endl << endl;
 
     cout << "Исходный массив M:\n";
 
     for (int i = 0; i < N; i++) {
         M[i] = rand() % k + 1;
-    }
-
-    // Выводим исходный M
-    for (int i = 0; i < N; i++) {
         cout << M[i] << " ";
     }
+    
     cout << endl << endl;
 
     cout << "Зашифрованный массив M:\n";
     for (int i = 0; i < N; i++) {
         M[i] = S[M[i] - 1];// В S индекс должен быть от 0 до k-1, поэтому M[i]-1
-    }
-
-    for (int i = 0; i < N; i++) {
         cout << M[i] << " ";
     }
+
     cout << endl << endl;
 
     int i;
